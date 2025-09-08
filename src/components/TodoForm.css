@@ -1,0 +1,9 @@
+.formbutton {
+    margin-left: 10%;
+    background-color: greenyellow;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
